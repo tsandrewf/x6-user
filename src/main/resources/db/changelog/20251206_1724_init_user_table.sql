@@ -1,0 +1,9 @@
+CREATE SCHEMA x6_user;
+
+CREATE TABLE x6_user.user (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR NOT NULL,
+    email VARCHAR UNIQUE NOT NULL,
+    login VARCHAR UNIQUE NOT NULL,
+    birthday DATE NOT NULL
+);

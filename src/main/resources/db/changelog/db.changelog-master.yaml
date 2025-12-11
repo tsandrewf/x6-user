@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: init-user-table
+      author: me
+      changes:
+        - sqlFile:
+            path: 20251206_1724_init_user_table.sql
+            relativeToChangelogFile: true
