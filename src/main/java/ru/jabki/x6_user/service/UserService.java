@@ -61,6 +61,9 @@ public class UserService {
         if (!StringUtils.hasText(user.getEmail())) {
             throw new UserException("Email пользователя не задан");
         }
+        if (!user.getEmail().matches("^[\\w-\\.]+@[\\w-]+(\\.[\\w-]+)*\\.[a-z]{2,}$")) {
+            throw new UserException("Email пользователя имеет недопустимый формат");
+        }
         if (!StringUtils.hasText(user.getLogin())) {
             throw new UserException("Login пользователя не задан");
         }

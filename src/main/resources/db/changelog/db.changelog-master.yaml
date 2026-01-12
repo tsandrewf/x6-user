@@ -6,3 +6,17 @@ databaseChangeLog:
         - sqlFile:
             path: 20251206_1724_init_user_table.sql
             relativeToChangelogFile: true
+  - changeSet:
+      id: add_column_to_user_table
+      author: me
+      changes:
+        - sqlFile:
+            path: 20260112_1531_add_column_to_user_table.sql
+            relativeToChangelogFile: true
+  - changeSet:
+      id: modify_column_in_user_table
+      author: me
+      changes:
+        - sqlFile:
+            path: 20260112_1618_modify_column_in_user_table.sql
+            relativeToChangelogFile: true

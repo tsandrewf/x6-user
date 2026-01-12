@@ -4,7 +4,6 @@ import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -22,7 +21,7 @@ import ru.jabki.x6_user.service.UserService;
 @Tag(name = "Пользователи")
 public class UserController {
 
-    public final UserService userService;
+    private final UserService userService;
 
     @PostMapping
     @Operation(summary = "Создать пользователя")

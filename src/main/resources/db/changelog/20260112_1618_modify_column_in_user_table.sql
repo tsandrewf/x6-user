@@ -1,0 +1,3 @@
+ALTER TABLE x6_user.user ALTER COLUMN create_date TYPE TIMESTAMP;
+ALTER TABLE x6_user.user ALTER COLUMN create_date SET DEFAULT now();
+ALTER TABLE x6_user.user ALTER COLUMN update_date TYPE TIMESTAMP;

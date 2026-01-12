@@ -13,14 +13,14 @@ import ru.jabki.x6_user.model.User;
 public class UserRepository {
 
     private static final String INSERT = """
-            INSERT INTO x6_user.user (name, email, login, birthday)
-            VALUES (:name, :email, :login, :birthday)
+            INSERT INTO x6_user.user (name, email, login, birthday, create_date)
+            VALUES (:name, :email, :login, :birthday, now())
             RETURNING *;
             """;
 
     private static final String UPDATE = """
             UPDATE x6_user.user
-            SET name = :name, email = :email, login = :login, birthday = :birthday
+            SET name = :name, email = :email, login = :login, birthday = :birthday, update_date = now()
             WHERE id = :id
             RETURNING *;
             """;

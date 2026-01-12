@@ -18,6 +18,8 @@ public class UserMapper implements RowMapper<User> {
                 .email(rs.getString("email"))
                 .login(rs.getString("login"))
                 .birthday(rs.getDate("birthday").toLocalDate())
+                .createDate(rs.getTimestamp("create_date") == null ? null : rs.getTimestamp("create_date").toLocalDateTime())
+                .updateDate(rs.getTimestamp("update_date") == null ? null : rs.getTimestamp("update_date").toLocalDateTime())
                 .build();
     }
 }
